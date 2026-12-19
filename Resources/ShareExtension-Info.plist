@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleDisplayName</key><string>FlexDrop</string>
+    <key>CFBundleName</key><string>FlexDrop</string>
+    <key>CFBundleExecutable</key><string>FlexDropShare</string>
+    <key>CFBundleIdentifier</key><string>world.dewey.dtools.flexdrop-share</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundlePackageType</key><string>XPC!</string>
+    <key>CFBundleShortVersionString</key><string>1.1</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>14.2</string>
+    <key>NSHumanReadableCopyright</key><string>© 2026 Dewey’s World</string>
+    <key>NSExtension</key>
+    <dict>
+        <key>NSExtensionPointIdentifier</key><string>com.apple.share-services</string>
+        <key>NSExtensionPrincipalClass</key><string>ShareViewController</string>
+        <key>NSExtensionAttributes</key>
+        <dict>
+            <key>NSExtensionActivationRule</key>
+            <dict>
+                <key>NSExtensionActivationSupportsFileWithMaxCount</key><integer>10</integer>
+                <key>NSExtensionActivationSupportsImageWithMaxCount</key><integer>10</integer>
+                <key>NSExtensionActivationSupportsMovieWithMaxCount</key><integer>10</integer>
+                <key>NSExtensionActivationSupportsText</key><true/>
+                <key>NSExtensionActivationSupportsWebURLWithMaxCount</key><integer>1</integer>
+            </dict>
+        </dict>
+    </dict>
+</dict>
+</plist>

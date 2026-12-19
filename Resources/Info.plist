@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>D-Tools</string>
+    <key>CFBundleDisplayName</key><string>D-Tools</string>
+    <key>CFBundleIdentifier</key><string>world.dewey.dtools</string>
+    <key>CFBundleExecutable</key><string>D-Tools</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.4</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>14.2</string>
+    <key>LSUIElement</key><true/>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>D-Tools uses system audio access only to change each app’s volume and output device. Audio is processed live on your Mac and is never recorded or sent anywhere.</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key><string>world.dewey.dtools</string>
+            <key>CFBundleURLSchemes</key><array><string>dtools</string></array>
+        </dict>
+    </array>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>D-Tools reads the files you’ve selected in Finder when you press ⌥⌘D to send them to FlexDrop.</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>D-Tools puts your new screenshots on the shelf.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>D-Tools saves files you receive by FlexDrop PIN to Downloads.</string>
+    <key>NSServices</key>
+    <array>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Add to Shelf</string></dict>
+            <key>NSMessage</key><string>serviceAddToShelf</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.item</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Send to FlexDrop</string></dict>
+            <key>NSMessage</key><string>serviceFlexDrop</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.item</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Send to FlexDrop with Options…</string></dict>
+            <key>NSMessage</key><string>serviceFlexDropOptions</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.item</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Compress Images</string></dict>
+            <key>NSMessage</key><string>serviceCompress</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.image</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Convert Images to JPG</string></dict>
+            <key>NSMessage</key><string>serviceJPG</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.image</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Convert Images to PNG</string></dict>
+            <key>NSMessage</key><string>servicePNG</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.image</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Resize Images to 1920 px</string></dict>
+            <key>NSMessage</key><string>serviceResize</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.image</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Make PDF from Images</string></dict>
+            <key>NSMessage</key><string>servicePDF</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.image</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Extract Text from Images</string></dict>
+            <key>NSMessage</key><string>serviceOCR</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.image</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Zip</string></dict>
+            <key>NSMessage</key><string>serviceZip</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.item</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Compress PDF</string></dict>
+            <key>NSMessage</key><string>serviceCompressPDF</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>com.adobe.pdf</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Convert PDF to PNG Images</string></dict>
+            <key>NSMessage</key><string>servicePDFToImages</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>com.adobe.pdf</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Convert PDF to JPG Images</string></dict>
+            <key>NSMessage</key><string>servicePDFToJPG</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>com.adobe.pdf</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Translate Thai ↔ English</string></dict>
+            <key>NSMessage</key><string>serviceTranslate</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.text</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Remove Background</string></dict>
+            <key>NSMessage</key><string>serviceRemoveBG</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.image</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Merge into One PDF</string></dict>
+            <key>NSMessage</key><string>serviceMergePDF</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.item</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Split PDF into Pages</string></dict>
+            <key>NSMessage</key><string>serviceSplitPDF</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>com.adobe.pdf</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Extract PDF Pages…</string></dict>
+            <key>NSMessage</key><string>serviceExtractPages</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>com.adobe.pdf</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Rotate PDF Right</string></dict>
+            <key>NSMessage</key><string>serviceRotatePDF</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>com.adobe.pdf</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Compress Video for LINE</string></dict>
+            <key>NSMessage</key><string>serviceCompressVideo</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.movie</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Convert Video to MP4</string></dict>
+            <key>NSMessage</key><string>serviceVideoMP4</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.movie</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Make GIF from Video</string></dict>
+            <key>NSMessage</key><string>serviceVideoGIF</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.movie</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Extract Audio from Video</string></dict>
+            <key>NSMessage</key><string>serviceVideoAudio</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.movie</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Trim Video…</string></dict>
+            <key>NSMessage</key><string>serviceTrimVideo</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.movie</string></array>
+        </dict>
+        <dict>
+            <key>NSMenuItem</key><dict><key>default</key><string>D-Tools: Rename Files…</string></dict>
+            <key>NSMessage</key><string>serviceRename</string>
+            <key>NSPortName</key><string>D-Tools</string>
+            <key>NSRequiredContext</key><dict/>
+            <key>NSSendFileTypes</key><array><string>public.item</string></array>
+        </dict>
+    </array>
+    <key>NSAppTransportSecurity</key>
+    <dict><key>NSAllowsLocalNetworking</key><true/></dict>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>D-Tools receives photos and files from your phone over Wi-Fi when you use Phone → Mac.</string>
+    <key>NSHumanReadableCopyright</key><string>© 2026 Dewey’s World</string>
+</dict>
+</plist>

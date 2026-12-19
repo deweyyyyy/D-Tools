@@ -1,0 +1,13 @@
+name = "dtools-updates"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Public home for D-Tools releases (friends' apps check /latest.json)
+routes = [{ pattern = "d-tools.deweysworld.app", custom_domain = true }]
+
+[[r2_buckets]]
+binding = "RELEASES"
+bucket_name = "dtools-releases"
+
+# PUBLISH_TOKEN is a secret: set by setup.sh with `wrangler secret put PUBLISH_TOKEN`

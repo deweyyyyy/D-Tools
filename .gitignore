@@ -1,0 +1,27 @@
+# Build output
+.build/
+dist/
+build.log
+windows/dist/
+windows/DTools.Windows/bin/
+windows/DTools.Windows/obj/
+updates-worker/node_modules/
+updates-worker/.wrangler/
+
+# Local trigger files used by dev-loop.sh / build.sh
+.rebuild
+.publish
+.no-publish
+.setup-updates
+.publish-windows
+.build-windows
+.publish-github
+
+# Scratch
+.diag
+diag.swift
+diag.txt
+.DS_Store
+*.swp
+.dev.vars
+.publish-github.sh

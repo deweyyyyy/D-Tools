@@ -1,0 +1,6 @@
+{
+  "name": "dtools-updates",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy" }
+}
